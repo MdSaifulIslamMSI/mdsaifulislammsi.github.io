@@ -1,0 +1,2 @@
+var e={admin:`Admin`,api:`API`,bi:`BI`,csv:`CSV`,db:`DB`,fx:`FX`,http:`HTTP`,id:`ID`,otp:`OTP`,pii:`PII`,upi:`UPI`,url:`URL`},t=(e=``)=>String(e||``).replace(/([a-z0-9])([A-Z])/g,`$1 $2`),n=(e=``)=>t(e).replace(/[^A-Za-z0-9]+/g,`_`).replace(/^_+|_+$/g,``).toLowerCase(),r=(t=``)=>{let r=n(t);return r?r.split(`_`).filter(Boolean).map(t=>e[t]||`${t.charAt(0).toUpperCase()}${t.slice(1)}`).join(` `):``},i=(e,t,i,a=``)=>{let o=n(i);return o?e(`${t}.${o}`,{},a||r(i)):a||``};export{n,i as r,r as t};
+//# sourceMappingURL=enumLocalization-BUC-zMDc.js.map
